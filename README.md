@@ -16,6 +16,6 @@ Any Chromium-based browser works: open `cv.html`, print to PDF, A4, margins defa
 
 ## Contents
 
-Summary, three projects (FaceControl, Nasaq, nasaq-api), skills, education, languages. No photo, no dates of birth, no invented employment: the projects are the evidence.
+Summary, three projects (FaceControl, Nasaq, nasaq-api), skills, languages. No photo, no dates of birth, no invented employment: the projects are the evidence.
 
 Last updated: December 2026.
